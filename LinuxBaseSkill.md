@@ -18,6 +18,7 @@ $ pwd
 ディレクトリの中身を表示したい
 ---
 `ls <表示したいディレクトリのパス>`
+
 ./ か何も指定しない場合は現在のディレクトリの中身を表示します
 
 <details>
@@ -211,12 +212,14 @@ $ pwd
 </details> 
 
 3. 対象ファイルを確認できる場所に移動しましょう (これで完了)
+
 `cd <findで出力されたパス>`
 
 <details>
 <summary> 実行例 </summary>
 
 項番1で検索した内容はファイルなので、ファイルが存在しているディレクトリまで移動します
+
 ```
 $ cd /root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill/items/
 ```
