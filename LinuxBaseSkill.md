@@ -15,9 +15,10 @@ $ pwd
 </details>
 
 
-現在のディレクトリ内にあるアイテムがファイル・ディレクトリのどちらかを表示したい
+ディレクトリの中身を表示したい
 ---
-`ls`
+`ls <表示したいディレクトリのパス>`
+./ か何も指定しない場合は現在のディレクトリの中身を表示します
 
 <details>
 <summary> 実行例 </summary>
@@ -29,7 +30,7 @@ README.md  items
 
 </details>
 
-#### 現在のディレクトリ内にあるファイル・ディレクトリの種類を確認したい
+#### 現在のディレクトリ内にあるモノがファイル・ディレクトリのどちらかを確認したい
 - 色で確認する
 ssh先の環境で異なりますが、ファイル名は白、ディレクトリであれば色付き(青など)が多いです
 
@@ -46,6 +47,51 @@ drwxr-xr-x    2 root     root            56 Jul 23 01:27 items
 ```
 
 </details> 
+
+ファイルの中身を表示したい
+---
+`cat <表示したいファイルのパス>`
+
+<details>
+<summary> 実行例 </summary>
+
+```
+$ cat green
+apple green
+aquamarine
+avocado
+billiard green
+bottle green
+celadon
+chartreuse green
+cobalt green
+emerald
+ever green
+forest green
+grass green
+green
+iron blue
+ivy green
+jade
+jasper green
+laurel green
+leaf green
+malachite green
+marine blue
+moss green
+olive
+parrot green
+peppermint green
+sage green
+spruce
+teal green
+turquoise blue
+turquoise green
+viridian
+```
+
+</details> 
+
 
 出力から特定の文字列に絞り込みたい
 ---
@@ -93,7 +139,7 @@ yellow
 
 </details> 
 
-検索に条件を設定し出力を絞り込みたい
+検索条件で出力を絞り込みたい
 ---
 ○○を含む文字列や、先頭の文字が○○な文字列などで絞り込む際は、正規表現を利用します
 正規表現で指定できる種類については[こちら](https://www.megasoft.co.jp/mifes/seiki/meta.html)を参照してください
@@ -114,8 +160,6 @@ spruce
 #### 末尾の文字列がeの文字列を出力したい
 `<絞り込みたい対象を出力するコマンド> | grep -e e$`
 
-```
-
 <details>
 <summary> 実行例 </summary>
 
@@ -129,5 +173,54 @@ olive
 spruce
 turquoise blue
 ```
+
+</details> 
+
+他にも[色んな絞り込み方](https://bi.biopapyrus.jp/os/linux/grep.html)があるので確認してみてください
+
+
+Q&A
+---
+
+#### 確認したいファイルが見つかりません
+1. `find` コマンドを活用して目的のファイルがどこにあるのか確認してみましょう
+`find (検索を開始したい位置) -name <検索対象の文字>`
+
+<details>
+<summary> 実行例 </summary>
+
+```
+### /はrootディレクトリであり、一番上すなわち、端末全体からredファイルがないかを確認しています
+$ find / -name red
+/root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill/items/red ※ここにある
+```
+
+2. 自分の今いる場所を確認しましょう
+今いる場所が目的のファイルを確認できる場所にいないと思われるので確認してみましょう
+`pwd`
+<details>
+<summary> 実行例 </summary>
+
+項番1を確認するとitemsディレクトリの中にあることが分かります。
+即ち現在の場所からではredファイルを確認することができません。
+```
+$ pwd
+/root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill
+```
+
+</details> 
+
+3. 対象ファイルを確認できる場所に移動しましょう (これで完了)
+`cd <findで出力されたパス>`
+
+<details>
+<summary> 実行例 </summary>
+
+項番1で検索した内容はファイルなので、ファイルが存在しているディレクトリまで移動します
+```
+$ cd /root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill/items/
+```
+
+</details> 
 
 </details> 
