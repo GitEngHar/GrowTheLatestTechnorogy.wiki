@@ -8,7 +8,6 @@
 <summary> 実行例 </summary>
 
 ```
-### 現在 /root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill に居ることを表しています
 $ pwd
 /root/GrowTheLatestTechnorogy/GLT-Reserve/LinuxBaseSkill
 ```
