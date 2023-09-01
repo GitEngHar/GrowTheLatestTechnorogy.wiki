@@ -121,6 +121,22 @@ ls でindex.htmlファイルが作成されていることが分かります
 
 <a href='https://wa3.i-3-i.info/word11204.html'>chmod【コマンド】とは｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典</a>
 
+<details>
+<summary> 実行例 </summary>
+
+項番1で検索した内容はファイルなので、ファイルが存在しているディレクトリまで移動します
+
+```bash
+$ chmod 777 index.html
+$ ls -l
+total 0
+-rwxrwxrwx    1 root     root             0 Sep  1 00:53 index.html
+```
+
+権限付与した対象ファイルが `-rwxrwxrwx` となっている
+
+</details>
+
 ## 名前(ファイル名、ディレクトリ名等)で絞り込みたい
 
 コマンド : `ls | grep -e <検索文字列>`
