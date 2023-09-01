@@ -94,6 +94,33 @@ viridian
 
 </details>
 
+## `index.html` ファイルを作成したい
+
+コマンド : `touch index.html`
+
+現在のディレクトリに中身が空の `index.htmlファイル` を作成します
+
+<details>
+<summary> 実行例 </summary>
+
+```bash
+$ touch index.html
+$ ls
+index.html
+```
+
+ls でindex.htmlファイルが作成されていることが分かります
+</details>
+
+## `index.html` に全てのユーザーが実行・閲覧・書き込みできる権限を付与したい
+
+コマンド : `chmod 777 index.html`
+
+カレントディレクトリに全てのユーザーが実行・閲覧・書き込みできるよう、ファイルの権限を編集します  
+セキュリティ上あまり良くないので適切な権限付与については以下の資料で確認しておくといいと思います
+
+<a href='https://wa3.i-3-i.info/word11204.html'>chmod【コマンド】とは｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典</a>
+
 ## 名前(ファイル名、ディレクトリ名等)で絞り込みたい
 
 コマンド : `ls | grep -e <検索文字列>`
