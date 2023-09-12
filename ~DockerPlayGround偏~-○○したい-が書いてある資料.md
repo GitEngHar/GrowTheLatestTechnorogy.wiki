@@ -11,7 +11,7 @@ PlaygroundLoginページ
 1. sshを実行できるターミナルを開きます
 2. 表示されているsshコマンドを全てコピーします
 3. コピーした内容をターミナルに張り付けて実行します
-4. `Are you sure you want to continue connecting (yes/no/[fingerprint])?` と表示されたら `yes` を入力し、Enterキーを押し下します。
+4. `Are you sure you want to continue connecting (yes/no/[fingerprint])?` と表示されたら `yes` を入力し、Enterキーを押下します。
 5. sshパスワードを聞かれるので入力して Enter を押してください (パスワードは入力してもターミナルに表示されません)
     1. 成功すれば結果画像のようになります
 
